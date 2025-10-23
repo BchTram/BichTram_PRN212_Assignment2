@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhamNgoBichTramLibrary", "PhamNgoBichTramLibrary\PhamNgoBichTramLibrary.csproj", "{21F370CE-09F5-4EC6-A355-10C551AB4593}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhamNgoBichTramWPF", "PhamNgoBichTramWPF\PhamNgoBichTramWPF.csproj", "{4202B40A-920B-4238-BAA2-F50BB4792964}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21F370CE-09F5-4EC6-A355-10C551AB4593}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21F370CE-09F5-4EC6-A355-10C551AB4593}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21F370CE-09F5-4EC6-A355-10C551AB4593}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21F370CE-09F5-4EC6-A355-10C551AB4593}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4202B40A-920B-4238-BAA2-F50BB4792964}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4202B40A-920B-4238-BAA2-F50BB4792964}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4202B40A-920B-4238-BAA2-F50BB4792964}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4202B40A-920B-4238-BAA2-F50BB4792964}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {637C5163-4455-44C9-AA8F-086FFC4BC1FD}
+	EndGlobalSection
+EndGlobal

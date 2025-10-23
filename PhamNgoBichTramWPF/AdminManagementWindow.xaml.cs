@@ -1,0 +1,40 @@
+﻿using PhamNgoBichTramWPF;
+using Services;
+using System.Windows;
+
+namespace PhamNgoBichTramWPF
+{
+    public partial class AdminManagementWindow : Window
+    {
+        private readonly ICustomerService _customerService;
+
+        public AdminManagementWindow()
+        {
+            InitializeComponent();
+            _customerService = new CustomerService();
+        }
+
+        private void CustomerManagement_Click(object sender, RoutedEventArgs e)
+        {
+            var customerWindow = new CustomerWindow();
+            customerWindow.Show();
+        }
+
+        private void RoomManagement_Click(object sender, RoutedEventArgs e)
+        {
+            new RoomWindow().Show();
+        }
+
+        private void RoomTypeManagement_Click(object sender, RoutedEventArgs e)
+        {
+            new RoomTypeWindow().Show();
+        }
+
+        private void Logout_Click(object sender, RoutedEventArgs e)
+        {
+            LoginWindow loginWindow = new LoginWindow();
+            loginWindow.Show();
+            this.Close();
+        }
+    }
+}
